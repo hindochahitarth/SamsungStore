@@ -1,0 +1,135 @@
+#slider {
+	overflow: hidden;
+}
+
+#slider figure {
+	position: relative;
+	width: 500%;
+	margin: 0;
+	left: 0;
+	animation: 20s slider infinite;
+}
+
+#slider figure img {
+	width: 20%;
+	float: left;
+
+}
+
+@keyframes slider {
+	0% {
+		left: 0%;
+	}
+
+	20% {
+		left: 0%;
+	}
+
+	25% {
+		left: -100%;
+	}
+
+	45% {
+		left: -100%;
+	}
+
+	50% {
+		left: -200%;
+	}
+
+	70% {
+		left: -200%;
+	}
+
+	75% {
+		left: -300%;
+	}
+
+	95% {
+		left: -300%;
+	}
+
+	100% {
+		left: -400%;
+	}
+}
+
+body {
+	background-image: linear-gradient(#87a8f2, #FFF);
+	background-repeat: no-repeat;
+}
+
+.menu ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+}
+
+.menu li {
+	float: right;
+}
+
+.menu li a {
+	display: block;
+	color: black;
+
+	padding: 14px 24px;
+	text-decoration: none;
+	transition: all 0.5s ease;
+}
+
+.menu li a:hover {
+	background-color: #003366;
+	color: #FFFFFF;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+#menu {
+	width: 320px;
+	margin-left: 20px;
+}
+
+#menu ul {
+	list-style-type: none;
+	margin: 5;
+	padding: 5;
+}
+
+#menu li a {
+	display: block;
+	width: 240px;
+	text-decoration: none;
+	border-bottom: dotted thin black;
+	padding: 10px;
+	color: #0000CC;
+}
+
+#menu li a:hover {
+	color: red;
+}
+
+h3 {
+	font-size: large;
+}
+
+a {
+	text-decoration: none;
+	color: black;
+}
+
+a:hover {
+	text-decoration: underline;
+	color: blue;
+}
+
+button{
+	background-color: black;
+	color: white;
+	border: none;
+}
+
+button:hover{
+	background-color: white;
+	color: black;
+}
